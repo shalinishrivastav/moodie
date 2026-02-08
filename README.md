@@ -1,4 +1,4 @@
-# StreamFlix - Movie Streaming Website
+# Moodie - Movie Streaming Website
 
 A modern, responsive movie streaming website homepage built with HTML, CSS, and JavaScript.
 
